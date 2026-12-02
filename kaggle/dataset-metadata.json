@@ -1,0 +1,18 @@
+{
+  "title": "Supplement Evidence & Label Benchmark",
+  "id": "jfoster1012/supplement-evidence-label-benchmark",
+  "subtitle": "Source-checked supplement study records + label-parsing test set",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "health",
+    "nutrition",
+    "medicine",
+    "nlp",
+    "text"
+  ],
+  "description": "**Source-checked evidence records for supplement ingredients, plus a Supplement Facts label-parsing test set, from [Supplement Intelligence](https://supplement-intelligence.com).**\n\n### Files\n- `evidence_outcomes.csv` — 7 human-study outcomes. Each records the preparation, studied daily amount + weight basis, design, sample size, effect, limitations, safety findings, DOI and PubMed link. Each was checked against its primary study; `source_access` says whether the full paper or only the abstract was available.\n- `label_fixtures.csv` — synthetic Supplement Facts labels with gold parse values and reference outputs from the Supplement Intelligence label analyzer (v1.4.1).\n- `CITATIONS.md` — the full citation index.\n\n### Good first notebooks\n1. Group studied amounts by weight basis (elemental vs extract vs salt) and see why a label \"mg\" isn't always comparable with a trial \"mg\".\n2. Score your own label parser on `label_fixtures.csv`: units, % DV, chemical forms, proprietary blends.\n3. Use the records as a grounding set and check whether an LLM cites the right trial for a question.\n\n### Important\nIngredient-level study provenance only. Not medical or dosing advice, and not a claim about any finished product.\n\n### License & citation\nCC BY 4.0. Please cite \"Supplement Intelligence Open Evidence & Label Benchmark (v1.0.0)\" and link https://supplement-intelligence.com. Source and changelog: https://github.com/johnfoster1012-pixel/supplement-intelligence-open-data\n"
+}

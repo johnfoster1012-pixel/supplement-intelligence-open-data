@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to https://supplement-intelligence.com."
+type: dataset
+title: "Supplement Intelligence Open Evidence & Label Benchmark Dataset"
+version: 1.0.0
+date-released: "2026-12-02"
+license: CC-BY-4.0
+url: "https://supplement-intelligence.com"
+repository: "https://github.com/johnfoster1012-pixel/supplement-intelligence-open-data"
+authors:
+  - name: "Supplement Intelligence"
+    website: "https://supplement-intelligence.com"
+  - family-names: "Foster"
+    given-names: "John"
+abstract: >-
+  Seven human-study evidence records for common supplement ingredients, each checked against
+  its primary study (the full paper, or the abstract where noted) with preparation, studied
+  daily amount and weight basis, effect, limitations and citation, plus synthetic Supplement
+  Facts label-parsing test cases with gold values and reference outputs from the Supplement
+  Intelligence label analyzer (v1.4.1).
+keywords: [dietary supplements, evidence-based medicine, clinical trials, PubMed, supplement labels, proprietary blends, label parsing, benchmark, RAG, MCP]

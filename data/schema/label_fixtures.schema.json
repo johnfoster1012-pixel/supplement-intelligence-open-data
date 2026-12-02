@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "label_fixtures row",
+  "type": "object",
+  "required": [
+    "fixture_id",
+    "fixture_kind",
+    "test_name",
+    "source_path",
+    "source_lines",
+    "source_type",
+    "label_text",
+    "gold",
+    "gold_passed",
+    "engine_output_v1_4_1"
+  ],
+  "properties": {
+    "fixture_id": {
+      "type": "string"
+    },
+    "fixture_kind": {
+      "type": "string"
+    },
+    "test_name": {
+      "type": "string"
+    },
+    "source_path": {
+      "type": "string"
+    },
+    "source_lines": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string"
+    },
+    "label_text": {
+      "type": "string"
+    },
+    "gold": {
+      "type": "array"
+    },
+    "gold_passed": {
+      "type": "boolean"
+    },
+    "engine_output_v1_4_1": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

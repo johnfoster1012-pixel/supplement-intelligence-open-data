@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "evidence_outcomes row",
+  "type": "object",
+  "required": [
+    "study_id",
+    "pmid",
+    "ingredient",
+    "outcome",
+    "terms",
+    "related_outcome_terms",
+    "preparation",
+    "preparation_detail",
+    "amount_mg_per_day",
+    "amount_basis",
+    "schedule",
+    "duration_days",
+    "design",
+    "n_randomized",
+    "n_completed",
+    "population",
+    "comparator",
+    "effect_measure",
+    "effect_estimate",
+    "effect_unit",
+    "effect_active_percent",
+    "effect_control_percent",
+    "effect_time_days",
+    "effect_confidence_interval",
+    "limitations",
+    "safety_findings",
+    "assessment_claim",
+    "assessment_verdict",
+    "assessment_grade",
+    "assessment_rationale",
+    "citation_title",
+    "citation_authors",
+    "citation_journal",
+    "citation_year",
+    "doi",
+    "doi_url",
+    "pubmed_url",
+    "source_url",
+    "source_locator",
+    "source_access",
+    "source_verified_at",
+    "last_evidence_review",
+    "canonical_url",
+    "dataset_version",
+    "source_repo",
+    "source_commit",
+    "mcp_server_version",
+    "non_dosing_notice"
+  ],
+  "properties": {
+    "study_id": {
+      "type": "string"
+    },
+    "pmid": {
+      "type": "string"
+    },
+    "ingredient": {
+      "type": "string"
+    },
+    "outcome": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "array"
+    },
+    "related_outcome_terms": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "preparation": {
+      "type": "string"
+    },
+    "preparation_detail": {
+      "type": "string"
+    },
+    "amount_mg_per_day": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "amount_basis": {
+      "type": "string"
+    },
+    "schedule": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "duration_days": {
+      "type": "integer"
+    },
+    "design": {
+      "type": "string"
+    },
+    "n_randomized": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "n_completed": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "population": {
+      "type": "string"
+    },
+    "comparator": {
+      "type": "string"
+    },
+    "effect_measure": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "effect_estimate": {
+      "type": [
+        "integer",
+        "null",
+        "number"
+      ]
+    },
+    "effect_unit": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "effect_active_percent": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "effect_control_percent": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "effect_time_days": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "effect_confidence_interval": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "safety_findings": {
+      "type": "string"
+    },
+    "assessment_claim": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "assessment_verdict": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "assessment_grade": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "assessment_rationale": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "citation_title": {
+      "type": "string"
+    },
+    "citation_authors": {
+      "type": "string"
+    },
+    "citation_journal": {
+      "type": "string"
+    },
+    "citation_year": {
+      "type": "integer"
+    },
+    "doi": {
+      "type": "string"
+    },
+    "doi_url": {
+      "type": "string"
+    },
+    "pubmed_url": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "source_locator": {
+      "type": "string"
+    },
+    "source_access": {
+      "type": "string"
+    },
+    "source_verified_at": {
+      "type": "string"
+    },
+    "last_evidence_review": {
+      "type": "string"
+    },
+    "canonical_url": {
+      "type": "string"
+    },
+    "dataset_version": {
+      "type": "string"
+    },
+    "source_repo": {
+      "type": "string"
+    },
+    "source_commit": {
+      "type": "string"
+    },
+    "mcp_server_version": {
+      "type": "string"
+    },
+    "non_dosing_notice": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and link to https://supplement-intelligence.com."
 type: dataset
 title: "Supplement Intelligence Open Evidence & Label Benchmark Dataset"
-version: 1.0.0
-date-released: "2026-12-02"
+version: 1.1.0
+date-released: "2026-12-26"
 license: CC-BY-4.0
 url: "https://supplement-intelligence.com"
 repository: "https://github.com/johnfoster1012-pixel/supplement-intelligence-open-data"
@@ -17,5 +17,6 @@ abstract: >-
   its primary study (the full paper, or the abstract where noted) with preparation, studied
   daily amount and weight basis, effect, limitations and citation, plus synthetic Supplement
   Facts label-parsing test cases with gold values and reference outputs from the Supplement
-  Intelligence label analyzer (v1.4.1).
+  Intelligence label analyzer (v1.4.1). Version 1.1.0 adds anonymized aggregates from
+  the December 2026 ashwagandha label audit.
 keywords: [dietary supplements, evidence-based medicine, clinical trials, PubMed, supplement labels, proprietary blends, label parsing, benchmark, RAG, MCP]

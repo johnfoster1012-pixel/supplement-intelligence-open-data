@@ -1,0 +1,723 @@
+{
+  "meta": {
+    "audit_id": "ashwagandha-2026-12",
+    "canonical_ingredient_url": "https://supplement-intelligence.com/ingredients/ashwagandha",
+    "data_version": "products:2026-10-02;ingredients:2026-10-02",
+    "dataset_version": "1.1.0",
+    "dsld_pull_date": "2026-12-02",
+    "engine_commit": "fac11dba3493b57ef3a3815d71bf9ba06cc1fe85",
+    "engine_version": "1.4.1",
+    "ksm66_comparison_note": "Of the nine engine comparisons, eight came from the 12 labels classified as KSM-66, and one came from a label classified as ambiguous overall because it lists both a comparable KSM-66 component and plain ashwagandha powder.",
+    "pool_count_reported": 1586,
+    "publication_status": "Checked by AI agents. John Foster, who runs Supplement Intelligence, reviewed the 17 flagged labels and signed off on December 26, 2026. Aggregate statistics only.",
+    "screened": 578,
+    "seed": 20261202,
+    "snapshot_revision": "823a34946a4f2fcf5a7040d824dd8da0613e462caa4646d8a35672288a5965b6",
+    "source_path": "label_audit/ashwagandha-2026-12/aggregate.json",
+    "source_repo": "johnfoster1012-pixel/supplement-intelligence-open-data",
+    "status": "flagged-labels-signed-off",
+    "study_reference": "PMID:23439798",
+    "suppression_rule": "Counts 1-4 are suppressed as '<5'; withheld/unreported cells are null in JSON and '\u2014' in CSV/Markdown; 0 is reported as 0.",
+    "suppression_threshold": 5
+  },
+  "results": {
+    "A_single": {
+      "amount_per_labeled_serving": {
+        "ashwagandha_mg_bucket_among_disclosed": {
+          "250-499": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "500-599": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "600-699": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "700-999": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "<250": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          ">=1000": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        },
+        "ratio_to_studied_daily_amount_among_ksm66_with_disclosed_mass": {
+          "0.5-<0.9": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "0.9-1.1": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "<0.5": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          ">1.1": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        }
+      },
+      "data_quality": {
+        "missing_serving_size": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "needs_human_review": {
+          "count": null,
+          "of": null,
+          "pct": null
+        }
+      },
+      "disclosure": {
+        "ashwagandha_amount_disclosed_as_mass": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "ashwagandha_amount_in_non_mass_unit": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "ashwagandha_amount_listed_unresolved": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "ashwagandha_inside_a_blend": {
+          "count": 0,
+          "of": 25,
+          "pct": 0.0
+        },
+        "ashwagandha_no_amount_listed": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "blend_detected_by_engine": {
+          "count": 0,
+          "of": 25,
+          "pct": 0.0
+        },
+        "engine_vs_dsld_blend_disagreements": {
+          "count": 0,
+          "of": 25,
+          "pct": 0.0
+        },
+        "multiple_ashwagandha_rows": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "undisclosed_blend_in_dsld_record": {
+          "count": 0,
+          "of": 25,
+          "pct": 0.0
+        }
+      },
+      "form": {
+        "engine_status_comparable": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "extract_type": {
+          "ambiguous": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "extract_unstandardized": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "ksm66": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "other_standardized": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "root_powder_or_unspecified": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "sensoril": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "shoden": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        },
+        "matches_reviewed_rct_preparation_ksm66": {
+          "count": null,
+          "of": null,
+          "pct": null
+        }
+      },
+      "formulation": {
+        "active_ingredient_rows_iqr": [
+          1.0,
+          1.0
+        ],
+        "active_ingredient_rows_median": 1,
+        "dosage_form": {
+          "bar": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "capsule": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "gummy": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "liquid": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "lozenge": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "other": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "powder": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "softgel": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "tablet": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        },
+        "five_or_more_actives": {
+          "count": 0,
+          "of": 25,
+          "pct": 0.0
+        }
+      },
+      "n": 25
+    },
+    "B_stress_formula": {
+      "amount_per_labeled_serving": {
+        "ashwagandha_mg_bucket_among_disclosed": {
+          "250-499": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "500-599": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "600-699": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "700-999": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "<250": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          ">=1000": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        },
+        "ratio_to_studied_daily_amount_among_ksm66_with_disclosed_mass": {
+          "0.5-<0.9": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "0.9-1.1": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "<0.5": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          ">1.1": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        }
+      },
+      "data_quality": {
+        "missing_serving_size": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "needs_human_review": {
+          "count": null,
+          "of": null,
+          "pct": null
+        }
+      },
+      "disclosure": {
+        "ashwagandha_amount_disclosed_as_mass": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "ashwagandha_amount_in_non_mass_unit": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "ashwagandha_amount_listed_unresolved": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "ashwagandha_inside_a_blend": {
+          "count": 9,
+          "of": 25,
+          "pct": 36.0
+        },
+        "ashwagandha_no_amount_listed": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "blend_detected_by_engine": {
+          "count": 12,
+          "of": 25,
+          "pct": 48.0
+        },
+        "engine_vs_dsld_blend_disagreements": {
+          "count": 0,
+          "of": 25,
+          "pct": 0.0
+        },
+        "multiple_ashwagandha_rows": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "undisclosed_blend_in_dsld_record": {
+          "count": 12,
+          "of": 25,
+          "pct": 48.0
+        }
+      },
+      "form": {
+        "engine_status_comparable": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "extract_type": {
+          "ambiguous": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "extract_unstandardized": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "ksm66": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "other_standardized": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "root_powder_or_unspecified": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "sensoril": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "shoden": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        },
+        "matches_reviewed_rct_preparation_ksm66": {
+          "count": null,
+          "of": null,
+          "pct": null
+        }
+      },
+      "formulation": {
+        "active_ingredient_rows_iqr": [
+          4.0,
+          11.0
+        ],
+        "active_ingredient_rows_median": 7,
+        "dosage_form": {
+          "bar": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "capsule": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "gummy": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "liquid": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "lozenge": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "other": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "powder": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "softgel": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "tablet": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        },
+        "five_or_more_actives": {
+          "count": 17,
+          "of": 25,
+          "pct": 68.0
+        },
+        "top_co_ingredients": [
+          {
+            "count": 8,
+            "ingredient_group": "Rhodiola",
+            "of": 25,
+            "pct": 32.0
+          },
+          {
+            "count": 7,
+            "ingredient_group": "Theanine",
+            "of": 25,
+            "pct": 28.0
+          },
+          {
+            "count": 5,
+            "ingredient_group": "Eleuthero",
+            "of": 25,
+            "pct": 20.0
+          }
+        ]
+      },
+      "n": 25
+    },
+    "overall": {
+      "amount_per_labeled_serving": {
+        "ashwagandha_mg_bucket_among_disclosed": {
+          "250-499": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "500-599": {
+            "count": "<5",
+            "of": 37,
+            "pct": null
+          },
+          "600-699": {
+            "count": 7,
+            "of": 37,
+            "pct": 18.9
+          },
+          "700-999": {
+            "count": "<5",
+            "of": 37,
+            "pct": null
+          },
+          "<250": {
+            "count": 8,
+            "of": 37,
+            "pct": 21.6
+          },
+          ">=1000": {
+            "count": "<5",
+            "of": 37,
+            "pct": null
+          }
+        },
+        "ratio_to_studied_daily_amount_among_ksm66_with_disclosed_mass": {
+          "0.5-<0.9": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "0.9-1.1": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "<0.5": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          ">1.1": {
+            "count": null,
+            "of": null,
+            "pct": null
+          }
+        }
+      },
+      "data_quality": {
+        "missing_serving_size": {
+          "count": "<5",
+          "of": 50,
+          "pct": null
+        },
+        "needs_human_review": {
+          "count": 17,
+          "of": 50,
+          "pct": 34.0
+        }
+      },
+      "disclosure": {
+        "ashwagandha_amount_disclosed_as_mass": {
+          "count": 37,
+          "of": 50,
+          "pct": 74.0
+        },
+        "ashwagandha_amount_in_non_mass_unit": {
+          "count": "<5",
+          "of": 50,
+          "pct": null
+        },
+        "ashwagandha_amount_listed_unresolved": {
+          "count": 0,
+          "of": 50,
+          "pct": 0.0
+        },
+        "ashwagandha_inside_a_blend": {
+          "count": 9,
+          "of": 50,
+          "pct": 18.0
+        },
+        "ashwagandha_no_amount_listed": {
+          "count": null,
+          "of": null,
+          "pct": null
+        },
+        "blend_detected_by_engine": {
+          "count": 12,
+          "of": 50,
+          "pct": 24.0
+        },
+        "engine_vs_dsld_blend_disagreements": {
+          "count": 0,
+          "of": 50,
+          "pct": 0.0
+        },
+        "multiple_ashwagandha_rows": {
+          "count": "<5",
+          "of": 50,
+          "pct": null
+        },
+        "undisclosed_blend_in_dsld_record": {
+          "count": 12,
+          "of": 50,
+          "pct": 24.0
+        }
+      },
+      "form": {
+        "engine_status_comparable": {
+          "count": 9,
+          "of": 50,
+          "pct": 18.0
+        },
+        "extract_type": {
+          "ambiguous": {
+            "count": "<5",
+            "of": 50,
+            "pct": null
+          },
+          "extract_unstandardized": {
+            "count": "<5",
+            "of": 50,
+            "pct": null
+          },
+          "ksm66": {
+            "count": 12,
+            "of": 50,
+            "pct": 24.0
+          },
+          "other_standardized": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "root_powder_or_unspecified": {
+            "count": 10,
+            "of": 50,
+            "pct": 20.0
+          },
+          "sensoril": {
+            "count": "<5",
+            "of": 50,
+            "pct": null
+          },
+          "shoden": {
+            "count": 0,
+            "of": 50,
+            "pct": 0.0
+          }
+        },
+        "matches_reviewed_rct_preparation_ksm66": {
+          "count": 12,
+          "of": 50,
+          "pct": 24.0
+        }
+      },
+      "formulation": {
+        "active_ingredient_rows_iqr": [
+          1.0,
+          7.0
+        ],
+        "active_ingredient_rows_median": 1.5,
+        "dosage_form": {
+          "bar": {
+            "count": 0,
+            "of": 50,
+            "pct": 0.0
+          },
+          "capsule": {
+            "count": null,
+            "of": null,
+            "pct": null
+          },
+          "gummy": {
+            "count": 0,
+            "of": 50,
+            "pct": 0.0
+          },
+          "liquid": {
+            "count": "<5",
+            "of": 50,
+            "pct": null
+          },
+          "lozenge": {
+            "count": 0,
+            "of": 50,
+            "pct": 0.0
+          },
+          "other": {
+            "count": "<5",
+            "of": 50,
+            "pct": null
+          },
+          "powder": {
+            "count": "<5",
+            "of": 50,
+            "pct": null
+          },
+          "softgel": {
+            "count": 0,
+            "of": 50,
+            "pct": 0.0
+          },
+          "tablet": {
+            "count": 6,
+            "of": 50,
+            "pct": 12.0
+          }
+        },
+        "five_or_more_actives": {
+          "count": 17,
+          "of": 50,
+          "pct": 34.0
+        }
+      },
+      "n": 50
+    }
+  }
+}
